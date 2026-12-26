@@ -1,0 +1,1219 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="2027년 2월 21일 일요일 오전 11시 30분, 울산 보람컨벤션 4층 카리나홀" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="김시우 · 호야 메구미 결혼합니다" />
+    <meta property="og:description" content="2027년 2월 21일 일요일 오전 11시 30분 · 울산 보람컨벤션 4층 카리나홀" />
+    <meta property="og:image" content="assets/cover.jpg" />
+    <meta property="og:image:width" content="1206" />
+    <meta property="og:image:height" content="804" />
+    <meta property="og:image:alt" content="김시우 · 호야 메구미" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="김시우 · 호야 메구미 결혼합니다" />
+    <meta name="twitter:description" content="2027년 2월 21일 일요일 오전 11시 30분 · 울산 보람컨벤션 4층 카리나홀" />
+    <meta name="twitter:image" content="assets/cover.jpg" />
+    <link rel="icon" href="data:," />
+    <title>김시우 · 호야 메구미 결혼합니다</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+JP:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* One serif system throughout: Cormorant Garamond for large English display,
+         Noto Serif KR / JP for Korean and Japanese (each stack lists the other
+         script second so mixed lines, e.g. the Korean address in JA mode, stay serif). */
+      :root {
+        color-scheme: light;
+        --ivory: #f4efe4;
+        --paper: #faf6ec;
+        --navy: #1f2c42;
+        --navy-soft: #46536a;
+        --muted: #8b8574;
+        --faint: #b3ab97;
+        --gold: #ac8a58;
+        --gold-line: #c9b183;
+        --burgundy: #6d2233;
+        --line: #ddd3bd;
+        --shadow: 0 30px 70px rgba(31, 44, 66, 0.16), 0 2px 12px rgba(31, 44, 66, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; overflow-x: clip; }
+      body {
+        background: var(--ivory);
+        color: var(--navy);
+        font-family: "Noto Serif KR", "Noto Serif JP", "AppleMyungjo", "Batang", serif;
+        -webkit-font-smoothing: antialiased;
+        min-height: 100dvh;
+      }
+      html[lang="ja"] body { font-family: "Noto Serif JP", "Noto Serif KR", "Hiragino Mincho ProN", "Yu Mincho", serif; }
+      img { max-width: 100%; }
+
+      .sheet {
+        background: var(--paper);
+        box-shadow: var(--shadow);
+        width: 100%;
+        max-width: min(560px, 100%);
+        margin: 0 auto;
+        position: relative;
+        overflow: hidden;
+        padding-bottom: calc(clamp(44px, 10vw, 64px) + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      .sheet::before {
+        content: "";
+        position: absolute;
+        inset: 12px;
+        border: 1px solid var(--gold-line);
+        opacity: 0.6;
+        pointer-events: none;
+        z-index: 4;
+      }
+
+      /* ---------- masthead ---------- */
+      .masthead {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: clamp(18px, 5vw, 26px) clamp(22px, 7vw, 44px) 0;
+        position: relative;
+        z-index: 6;
+      }
+      .masthead .place {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(11.5px, 3.4vw, 13px);
+        font-weight: 600;
+        letter-spacing: 0.34em;
+        color: var(--navy-soft);
+        margin: 0;
+        white-space: nowrap;
+      }
+      .masthead .place .dot { color: var(--burgundy); }
+      .lang-toggle {
+        display: flex;
+        flex: none;
+        border: 1px solid var(--gold-line);
+        border-radius: 999px;
+        padding: 3px;
+        background: transparent;
+      }
+      .lang-toggle button {
+        font: inherit;
+        font-size: 11.5px;
+        letter-spacing: 0.05em;
+        border: 0;
+        background: transparent;
+        color: var(--navy-soft);
+        padding: 5px clamp(9px, 3vw, 13px);
+        border-radius: 999px;
+        cursor: pointer;
+      }
+      .lang-toggle button[aria-pressed="true"] {
+        background: var(--navy);
+        color: var(--paper);
+        font-weight: 600;
+      }
+      .lang-toggle button:focus-visible,
+      .thumb:focus-visible,
+      .copy-btn:focus-visible,
+      .addr-copy-btn:focus-visible,
+      .map-btn:focus-visible,
+      .lb-btn:focus-visible {
+        outline: 2px solid var(--burgundy);
+        outline-offset: 2px;
+      }
+
+      /* ---------- cover (whole photo, text on ivory bands) ---------- */
+      .cover {
+        position: relative;
+        min-height: calc(100svh - 62px);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        text-align: center;
+        color: var(--navy);
+        background: var(--paper);
+      }
+      .cover-top {
+        padding: clamp(26px, 7vw, 44px) clamp(20px, 6vw, 40px) clamp(20px, 5.5vw, 32px);
+      }
+      .eyebrow {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(12px, 3.6vw, 14px);
+        font-weight: 600;
+        letter-spacing: 0.52em;
+        text-indent: 0.52em;
+        color: var(--burgundy);
+        margin: 0 0 clamp(12px, 3.5vw, 18px);
+      }
+      .cover-names {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(40px, 13vw, 68px);
+        font-weight: 500;
+        letter-spacing: 0.06em;
+        text-indent: 0.06em;
+        line-height: 1.12;
+        color: var(--navy);
+        margin: 0;
+        white-space: nowrap;
+      }
+      .cover-names .line { display: block; }
+      .cover-names .amp {
+        font-style: italic;
+        font-weight: 400;
+        color: var(--burgundy);
+        font-size: 0.78em;
+        padding: 0 0.04em;
+      }
+      .rule {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: clamp(18px, 5vw, 26px) auto 0;
+        max-width: min(220px, 62vw);
+      }
+      .rule::before, .rule::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--gold-line);
+      }
+      .rule .diamond {
+        width: 6px;
+        height: 6px;
+        background: var(--gold);
+        transform: rotate(45deg);
+        flex: none;
+      }
+      .cover-photo {
+        margin: 0;
+        width: 100%;
+        flex: none;
+      }
+      .cover-photo img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1206 / 804;
+        object-fit: contain;
+      }
+      .cover-bottom {
+        padding: clamp(22px, 6vw, 34px) clamp(20px, 6vw, 40px) calc(clamp(20px, 5vw, 28px) + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      .cover-names-small {
+        font-size: clamp(12px, 3.7vw, 14px);
+        font-weight: 600;
+        letter-spacing: 0.3em;
+        text-indent: 0.3em;
+        margin: 0;
+        white-space: nowrap;
+      }
+      .cover-date {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(18px, 5.6vw, 22px);
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-indent: 0.18em;
+        white-space: nowrap;
+        margin: 10px 0 0;
+      }
+      .cover-date .dow-en { color: var(--burgundy); }
+      .cover-where {
+        font-size: clamp(13px, 4vw, 14.5px);
+        font-weight: 400;
+        letter-spacing: 0.1em;
+        margin: 7px 0 0;
+        color: var(--navy-soft);
+      }
+      .cover-where .hall { color: var(--muted); }
+      html[lang="ja"] .cover-where .hall { display: block; margin-top: 2px; }
+      .scroll-hint {
+        width: 1px;
+        height: 34px;
+        margin: 20px auto 0;
+        background: linear-gradient(to bottom, var(--gold), transparent);
+      }
+
+      /* ---------- sections ---------- */
+      section.block {
+        text-align: center;
+        padding: clamp(48px, 13vw, 76px) clamp(22px, 7vw, 44px) 0;
+      }
+      .section-label {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.5em;
+        text-indent: 0.5em;
+        color: var(--gold);
+        margin: 0 0 14px;
+      }
+      .section-title {
+        font-size: 19px;
+        font-weight: 500;
+        letter-spacing: 0.22em;
+        text-indent: 0.22em;
+        margin: 0;
+      }
+      .section-rule {
+        width: 34px;
+        height: 1px;
+        background: var(--burgundy);
+        margin: 24px auto 34px;
+        opacity: 0.75;
+      }
+      .greeting {
+        font-size: clamp(14.5px, 4.2vw, 15.5px);
+        font-weight: 400;
+        line-height: 2.05;
+        letter-spacing: 0.03em;
+        color: var(--navy-soft);
+        margin: 0;
+        word-break: keep-all;
+      }
+      html[lang="ja"] .greeting { word-break: normal; }
+
+      .names { margin-top: 44px; }
+      .parents {
+        font-size: 13.5px;
+        font-weight: 400;
+        letter-spacing: 0.07em;
+        color: var(--muted);
+        margin: 0 0 7px;
+        word-break: keep-all;
+      }
+      html[lang="ja"] .parents { word-break: normal; }
+      .parents .parent-names { font-weight: 500; color: var(--navy); }
+      .name-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        gap: 16px;
+        margin: 0;
+      }
+      .role {
+        font-size: 12px;
+        letter-spacing: 0.3em;
+        color: var(--burgundy);
+        min-width: min(46px, 15vw);
+        text-align: right;
+      }
+      .name {
+        font-size: clamp(26px, 7.2vw, 31px);
+        font-weight: 500;
+        letter-spacing: 0.16em;
+        line-height: 1.45;
+        min-width: min(170px, 52vw);
+        text-align: left;
+        white-space: nowrap;
+      }
+      html[lang="ja"] .name { letter-spacing: 0.05em; }
+      .and {
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-size: 19px;
+        color: var(--gold);
+        margin: 15px 0;
+      }
+
+      /* ---------- calendar ---------- */
+      .calendar { margin: clamp(40px, 11vw, 52px) auto 0; max-width: min(300px, 100%); }
+      .cal-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.34em;
+        text-indent: 0.34em;
+        color: var(--navy-soft);
+        margin: 0 0 18px;
+      }
+      .cal-grid {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 2px 0;
+        font-size: 13.5px;
+        font-weight: 400;
+        font-variant-numeric: tabular-nums lining-nums;
+      }
+      .cal-grid .dow {
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        color: var(--faint);
+        padding-bottom: 10px;
+      }
+      .cal-grid .dow.sun, .cal-grid .day.sun { color: #a35a5a; }
+      .cal-grid .day {
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .cal-grid .day.wedding {
+        background: var(--burgundy);
+        color: var(--paper);
+        border-radius: 50%;
+        width: 36px;
+        margin: 0 auto;
+        font-weight: 600;
+      }
+
+
+      /* ---------- gallery ---------- */
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: clamp(4px, 1.6vw, 6px);
+      }
+      .thumb {
+        border: 0;
+        padding: 0;
+        margin: 0;
+        background: var(--line);
+        cursor: pointer;
+        overflow: hidden;
+        aspect-ratio: 1 / 1;
+        display: block;
+      }
+      .thumb img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.7s ease, opacity 0.7s ease;
+      }
+      @media (hover: hover) {
+        .thumb:hover img { transform: scale(1.045); }
+      }
+      .gallery-note {
+        margin: 18px 0 0;
+        font-size: 12px;
+        letter-spacing: 0.1em;
+        color: var(--faint);
+      }
+
+      /* ---------- details ---------- */
+      .info-rows { max-width: min(340px, 100%); margin: 0 auto; text-align: left; }
+      .info-row {
+        display: grid;
+        grid-template-columns: clamp(54px, 18vw, 74px) 1fr;
+        gap: 14px;
+        padding: 15px 2px;
+        border-bottom: 1px solid var(--line);
+        align-items: baseline;
+      }
+      .info-row:first-child { border-top: 1px solid var(--line); }
+      .info-key {
+        font-size: 12px;
+        letter-spacing: 0.26em;
+        color: var(--burgundy);
+      }
+      .info-val {
+        font-size: 14.5px;
+        font-weight: 400;
+        letter-spacing: 0.04em;
+        line-height: 1.75;
+        margin: 0;
+        word-break: keep-all;
+      }
+      html[lang="ja"] .info-val { word-break: normal; }
+      .info-val .sub { display: block; font-size: 12.5px; font-weight: 400; color: var(--muted); }
+
+      /* ---------- d-day ---------- */
+      .dday-block { margin-top: clamp(38px, 10vw, 48px); text-align: center; }
+      .dday-label {
+        font-size: 12px;
+        letter-spacing: 0.34em;
+        text-indent: 0.34em;
+        color: var(--muted);
+        margin: 0;
+      }
+      .dday-big {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(72px, 21vw, 104px);
+        font-weight: 600;
+        line-height: 1.05;
+        letter-spacing: 0.02em;
+        color: var(--navy);
+        margin: 6px 0 0;
+        font-variant-numeric: tabular-nums lining-nums;
+      }
+      .dday-big .dday-d { color: var(--burgundy); font-weight: 500; }
+      .dday-sub {
+        font-size: 13px;
+        letter-spacing: 0.14em;
+        text-indent: 0.14em;
+        color: var(--navy-soft);
+        margin: 10px 0 0;
+      }
+
+      /* ---------- location ---------- */
+      .venue-name {
+        font-size: 16.5px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        line-height: 1.7;
+        margin: 0;
+        word-break: keep-all;
+      }
+      html[lang="ja"] .venue-name { word-break: normal; }
+      .venue-name .hall { color: var(--muted); font-weight: 400; }
+      .venue-address {
+        font-size: 13.5px;
+        font-weight: 400;
+        letter-spacing: 0.06em;
+        color: var(--navy-soft);
+        margin: 6px 0 0;
+        line-height: 1.8;
+      }
+      .venue-address .sub { display: block; font-size: 12px; color: var(--muted); }
+      .map-buttons {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: clamp(6px, 2vw, 10px);
+        max-width: min(360px, 100%);
+        margin: clamp(24px, 7vw, 32px) auto 0;
+      }
+      .map-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 9px;
+        padding: 16px 4px 13px;
+        border: 1px solid var(--line);
+        background: transparent;
+        color: var(--navy);
+        text-decoration: none;
+        font-size: 12.5px;
+        letter-spacing: 0.04em;
+        transition: border-color 0.25s ease, background 0.25s ease;
+      }
+      @media (hover: hover) {
+        .map-btn:hover { border-color: var(--gold-line); background: #f7f1e2; }
+      }
+      .map-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: none;
+      }
+      .map-icon svg { display: block; width: 17px; height: 21px; }
+      .map-icon.naver { background: #03c75a; }
+      .map-icon.kakao { background: #fee500; }
+      .map-icon.google { background: #fff; border: 1px solid var(--line); }
+      .addr-copy-btn {
+        font: inherit;
+        font-size: 12.5px;
+        letter-spacing: 0.1em;
+        text-indent: 0.1em;
+        color: var(--navy);
+        background: transparent;
+        border: 1px solid var(--gold-line);
+        border-radius: 999px;
+        padding: 9px 22px;
+        margin-top: 20px;
+        cursor: pointer;
+      }
+
+      /* ---------- account ---------- */
+      .account { max-width: min(360px, 100%); margin: 0 auto; text-align: left; border-top: 1px solid var(--line); }
+      .account-panel { padding: 20px 4px 2px; }
+      .account-notice {
+        margin: 0 0 8px;
+        font-size: 12px;
+        line-height: 1.7;
+        color: var(--muted);
+        text-align: center;
+        word-break: keep-all;
+      }
+      html[lang="ja"] .account-notice { word-break: normal; }
+      .account-row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        column-gap: 12px;
+        row-gap: 7px;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px dashed var(--line);
+      }
+      .account-row:last-child { border-bottom: 0; }
+      .account-label {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 12.5px;
+        letter-spacing: 0.1em;
+        color: var(--burgundy);
+      }
+      .account-info { grid-column: 1 / -1; grid-row: 2; min-width: 0; }
+      .account-number { margin: 0; font-size: clamp(13.5px, 4vw, 15px); font-weight: 500; letter-spacing: 0.03em; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; }
+      .account-holder { margin: 3px 0 0; font-size: 12.5px; font-weight: 400; color: var(--muted); }
+      .copy-btn {
+        grid-column: 2;
+        grid-row: 1;
+        font: inherit;
+        font-size: 12px;
+        letter-spacing: 0.06em;
+        color: var(--navy);
+        background: transparent;
+        border: 1px solid var(--gold-line);
+        border-radius: 999px;
+        padding: 6px 13px;
+        cursor: pointer;
+      }
+
+      /* ---------- footer ---------- */
+      .footer { text-align: center; padding: clamp(52px, 14vw, 80px) clamp(22px, 7vw, 44px) 0; }
+      .footer-names {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 17px;
+        font-weight: 600;
+        letter-spacing: 0.34em;
+        text-indent: 0.34em;
+        margin: 0;
+      }
+      .footer-names .amp { font-style: italic; color: var(--burgundy); }
+      .draft-note {
+        margin: 20px 0 0;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        color: var(--faint);
+      }
+
+      /* ---------- reveal ---------- */
+      .reveal {
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity 0.9s ease, transform 0.9s ease;
+      }
+      .reveal.in { opacity: 1; transform: none; }
+
+      /* ---------- lightbox ---------- */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(18, 24, 38, 0.94);
+        display: flex;
+        flex-direction: column;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.35s ease;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .lightbox[hidden] { display: none; }
+      .lightbox.open { opacity: 1; pointer-events: auto; }
+      .lb-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 20px 8px;
+        color: #e9e2d0;
+      }
+      .lb-count {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 16px;
+        letter-spacing: 0.3em;
+        margin: 0;
+      }
+      .lb-count .sep { color: #c9a3ad; }
+      .lb-btn {
+        font: inherit;
+        border: 0;
+        background: transparent;
+        color: #e9e2d0;
+        cursor: pointer;
+        padding: 10px;
+        line-height: 0;
+      }
+      .lb-stage {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        padding: 8px 12px;
+        touch-action: pan-y;
+      }
+      .lb-stage img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        opacity: 0;
+        transform: scale(0.985);
+        transition: opacity 0.4s ease, transform 0.4s ease;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      }
+      .lb-stage img.shown { opacity: 1; transform: none; }
+      .lb-nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 34px;
+        padding: 10px 20px 22px;
+      }
+      .lb-nav .lb-btn { padding: 12px 16px; }
+
+      @media (max-width: 380px) {
+        .name { font-size: clamp(23px, 7.4vw, 26px); }
+        .name-row { gap: 10px; }
+        .section-title { letter-spacing: 0.16em; text-indent: 0.16em; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .reveal { opacity: 1; transform: none; transition: none; }
+        .thumb img, .lightbox, .lb-stage img, .map-btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="sheet">
+      <header class="masthead">
+        <p class="place">ULSAN <span class="dot">·</span> KOREA</p>
+        <nav class="lang-toggle" id="langToggle" aria-label="언어 선택">
+          <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+          <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+        </nav>
+      </header>
+
+      <!-- Cover -->
+      <div class="cover">
+        <div class="cover-top">
+          <p class="eyebrow">THE WEDDING OF</p>
+          <h1 class="cover-names"><span class="line">SIWOO</span><span class="line"><span class="amp">&amp;</span> MEGUMI</span></h1>
+          <div class="rule" aria-hidden="true"><span class="diamond"></span></div>
+        </div>
+        <figure class="cover-photo">
+          <img id="coverImg" src="assets/cover.jpg" alt="웨스틴 도쿄의 계단에서 손을 잡고 서 있는 신랑 김시우와 신부 호야 메구미" width="1206" height="804" fetchpriority="high" />
+        </figure>
+        <div class="cover-bottom">
+          <p class="cover-names-small" data-i18n="coverNamesSmall">김시우 · 호야 메구미</p>
+          <p class="cover-date">2027.02.21 <span class="dow-en">SUN</span> 11:30</p>
+          <p class="cover-where" data-i18n="where">울산 보람컨벤션 <span class="hall">4층 카리나홀</span></p>
+          <div class="scroll-hint" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Invitation -->
+      <section class="block reveal">
+        <p class="section-label">INVITATION</p>
+        <h2 class="section-title" data-i18n="inviteTitle">초대합니다</h2>
+        <div class="section-rule" aria-hidden="true"></div>
+        <p class="greeting" data-i18n="greeting">
+          서로 다른 두 사람이 만나<br />
+          하나의 길을 함께 걷기로 했습니다.<br />
+          소중한 분들을 모시고<br />
+          새로운 시작을 함께하려 합니다.
+        </p>
+
+        <div class="names">
+          <p class="parents" data-i18n="groomParents"><span class="parent-names">김이성 · 이지미</span>의 장남</p>
+          <p class="name-row"><span class="role" data-i18n="groomRole">신랑</span><span class="name" data-i18n="groomName">김시우</span></p>
+          <p class="and">and</p>
+          <p class="parents" data-i18n="brideParents"><span class="parent-names">호야 토시키 · 콘노 아츠코</span>의 장녀</p>
+          <p class="name-row"><span class="role" data-i18n="brideRole">신부</span><span class="name" data-i18n="brideName">호야 메구미</span></p>
+        </div>
+
+        <div class="calendar" id="calendar" aria-label="2027년 2월 달력, 21일 예식">
+          <p class="cal-title">FEBRUARY 2027</p>
+          <div class="cal-grid" aria-hidden="true">
+            <span class="dow sun" data-dow="0">일</span><span class="dow" data-dow="1">월</span><span class="dow" data-dow="2">화</span><span class="dow" data-dow="3">수</span><span class="dow" data-dow="4">목</span><span class="dow" data-dow="5">금</span><span class="dow" data-dow="6">토</span>
+            <span class="day"></span><span class="day">1</span><span class="day">2</span><span class="day">3</span><span class="day">4</span><span class="day">5</span><span class="day">6</span>
+            <span class="day sun">7</span><span class="day">8</span><span class="day">9</span><span class="day">10</span><span class="day">11</span><span class="day">12</span><span class="day">13</span>
+            <span class="day sun">14</span><span class="day">15</span><span class="day">16</span><span class="day">17</span><span class="day">18</span><span class="day">19</span><span class="day">20</span>
+            <span class="day wedding">21</span><span class="day">22</span><span class="day">23</span><span class="day">24</span><span class="day">25</span><span class="day">26</span><span class="day">27</span>
+            <span class="day sun">28</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="block">
+        <div class="reveal">
+          <p class="section-label">GALLERY</p>
+          <h2 class="section-title" data-i18n="galleryTitle">우리의 순간</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+        <p class="gallery-note" data-i18n="galleryNote">사진을 누르면 크게 볼 수 있습니다</p>
+      </section>
+
+      <!-- Details -->
+      <section class="block reveal">
+        <p class="section-label">DETAILS</p>
+        <h2 class="section-title" data-i18n="detailsTitle">예식 안내</h2>
+        <div class="section-rule" aria-hidden="true"></div>
+        <div class="info-rows">
+          <div class="info-row">
+            <span class="info-key" data-i18n="infoWhenKey">일시</span>
+            <p class="info-val" data-i18n="infoWhenVal">2027년 2월 21일 일요일<span class="sub">오전 11시 30분</span></p>
+          </div>
+          <div class="info-row">
+            <span class="info-key" data-i18n="infoWhereKey">장소</span>
+            <p class="info-val" data-i18n="infoWhereVal">울산 보람컨벤션 4층 카리나홀<span class="sub">울산 남구 왕생로 160</span></p>
+          </div>
+        </div>
+        <div class="dday-block" id="ddayBlock">
+          <p class="dday-label" data-i18n="ddayLabel">예식까지</p>
+          <p class="dday-big" id="ddayBig"><span class="dday-d">D-</span><span id="ddayNum">–</span></p>
+          <p class="dday-sub" id="ddaySub" data-i18n="ddaySub">2027년 2월 21일 일요일</p>
+        </div>
+      </section>
+
+      <!-- Location -->
+      <section class="block">
+        <div class="reveal">
+          <p class="section-label">LOCATION</p>
+          <h2 class="section-title" data-i18n="locationTitle">오시는 길</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+        <p class="venue-name" data-i18n="venueName">보람컨벤션 <span class="hall">4층 카리나홀</span></p>
+        <p class="venue-address" data-i18n="venueAddress">울산 남구 왕생로 160</p>
+
+        <div class="map-buttons">
+          <a class="map-btn" href="https://naver.me/5z5sDoPS" target="_blank" rel="noopener">
+            <span class="map-icon naver" aria-hidden="true">
+              <svg viewBox="0 0 22 28" fill="none" aria-hidden="true">
+                <path d="M2.9 24.8 V3.2 h5.4 l5.4 10.8 V3.2 h5.4 v21.6 h-5.4 l-5.4-10.8 v10.8 Z" fill="#fff"/>
+              </svg>
+            </span>
+            <span data-i18n="naverLabel">네이버지도</span>
+          </a>
+          <a class="map-btn" href="https://map.kakao.com/place/830274756" target="_blank" rel="noopener">
+            <span class="map-icon kakao" aria-hidden="true">
+              <svg viewBox="0 0 22 28" fill="none" aria-hidden="true">
+                <path d="M11 27 C11 27 2 17.6 2 10.2 C2 5 6 1 11 1 C16 1 20 5 20 10.2 C20 17.6 11 27 11 27 Z" fill="#3a1d1d"/>
+                <circle cx="11" cy="10.2" r="3.6" fill="#fee500"/>
+              </svg>
+            </span>
+            <span data-i18n="kakaoLabel">카카오맵</span>
+          </a>
+          <a class="map-btn" href="https://maps.app.goo.gl/SPxdU4nx4cn6E4wJ6" target="_blank" rel="noopener">
+            <span class="map-icon google" aria-hidden="true">
+              <svg viewBox="0 0 22 28" fill="none" aria-hidden="true">
+                <defs>
+                  <clipPath id="gmap-pin">
+                    <path d="M11 27 C11 27 2 17.6 2 10.2 C2 5 6 1 11 1 C16 1 20 5 20 10.2 C20 17.6 11 27 11 27 Z"/>
+                  </clipPath>
+                </defs>
+                <g clip-path="url(#gmap-pin)">
+                  <path d="M11 10.2 L1.4 14.6 L1.4 0.4 L20.6 0.4 L19.4 4.9 Z" fill="#ea4335"/>
+                  <path d="M11 10.2 L19.4 4.9 L20.6 13.9 Z" fill="#fbbc04"/>
+                  <path d="M11 10.2 L20.6 13.9 L11 27.6 Z" fill="#34a853"/>
+                  <path d="M11 10.2 L11 27.6 L1.4 14.6 Z" fill="#4285f4"/>
+                </g>
+                <circle cx="11" cy="10.2" r="3.6" fill="#fff"/>
+              </svg>
+            </span>
+            <span data-i18n="googleLabel">구글지도</span>
+          </a>
+        </div>
+
+        <button type="button" class="addr-copy-btn" data-copy="울산 남구 왕생로 160" data-label-key="addressCopyLabel" data-i18n="addressCopyLabel">예식장 주소 복사</button>
+      </section>
+
+      <!-- Account -->
+      <section class="block">
+        <div class="reveal">
+          <p class="section-label">WITH GRATITUDE</p>
+          <h2 class="section-title" data-i18n="accountTitle">마음 전하실 곳</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+        <div class="account">
+          <div class="account-panel">
+            <p class="account-notice" data-i18n="accountNotice">※ 예시용 샘플 계좌입니다. 실제 계좌가 아닙니다.</p>
+            <div class="account-row">
+              <span class="account-label" data-i18n="accountGroomLabel">신랑</span>
+              <div class="account-info">
+                <p class="account-number" data-i18n="accountNumber">샘플은행 000-0000-000000</p>
+                <p class="account-holder" data-i18n="accountGroomHolder">예금주 김시우</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy="000-0000-000000" data-i18n="copyLabel">복사</button>
+            </div>
+            <div class="account-row">
+              <span class="account-label" data-i18n="accountFatherLabel">아버님</span>
+              <div class="account-info">
+                <p class="account-number" data-i18n="accountNumber">샘플은행 000-0000-000000</p>
+                <p class="account-holder" data-i18n="accountFatherHolder">예금주 김이성</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy="000-0000-000000" data-i18n="copyLabel">복사</button>
+            </div>
+            <div class="account-row">
+              <span class="account-label" data-i18n="accountMotherLabel">어머님</span>
+              <div class="account-info">
+                <p class="account-number" data-i18n="accountNumber">샘플은행 000-0000-000000</p>
+                <p class="account-holder" data-i18n="accountMotherHolder">예금주 이지미</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy="000-0000-000000" data-i18n="copyLabel">복사</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer reveal">
+        <p class="footer-names">SIWOO <span class="amp">&amp;</span> MEGUMI</p>
+        <p class="draft-note" data-i18n="draftNote">디자인 시안 — 문구와 계좌는 예시입니다</p>
+      </footer>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기" hidden>
+      <div class="lb-top">
+        <p class="lb-count"><span id="lbCurrent">1</span> <span class="sep">/</span> <span id="lbTotal">12</span></p>
+        <button type="button" class="lb-btn" id="lbClose" aria-label="닫기">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 3 L17 17 M17 3 L3 17" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lb-stage" id="lbStage">
+        <img id="lbImg" alt="" />
+      </div>
+      <div class="lb-nav">
+        <button type="button" class="lb-btn" id="lbPrev" aria-label="이전 사진">
+          <svg width="26" height="16" viewBox="0 0 26 16" fill="none" aria-hidden="true">
+            <path d="M25 8 H2 M8 2 L2 8 L8 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button type="button" class="lb-btn" id="lbNext" aria-label="다음 사진">
+          <svg width="26" height="16" viewBox="0 0 26 16" fill="none" aria-hidden="true">
+            <path d="M1 8 H24 M18 2 L24 8 L18 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        /* Gallery in filename order: gallery-1..6, 8..13 (gallery-7 is the cover, excluded). */
+        var PHOTOS = [
+          { n: 1, ko: "캔들을 들고 입장하는 신랑과 버건디 드레스의 신부", ja: "キャンドルを持って入場する新郎とバーガンディのドレスの新婦" },
+          { n: 2, ko: "엘리베이터 거울 앞에서 손을 흔드는 신랑과 신부", ja: "エレベーターの鏡の前で手を振る新郎と新婦" },
+          { n: 3, ko: "웨스틴 도쿄 무대 위의 신랑과 신부", ja: "ウェスティン東京のステージに立つ新郎と新婦" },
+          { n: 4, ko: "마차를 타고 손을 흔드는 신랑과 신부", ja: "馬車に乗って手を振る新郎と新婦" },
+          { n: 5, ko: "채플에서 하객들의 박수를 받으며 걷는 신랑과 신부", ja: "チャペルで拍手を受けながら歩く新郎と新婦" },
+          { n: 6, ko: "샹들리에 아래 로비에 서 있는 신랑과 신부", ja: "シャンデリアの下、ロビーに立つ新郎と新婦" },
+          { n: 8, ko: "계단 위에서 부케를 든 신부", ja: "階段の上でブーケを持つ新婦" },
+          { n: 9, ko: "돔 천장 아래 로비에 서 있는 신랑과 신부", ja: "ドーム天井の下、ロビーに立つ新郎と新婦" },
+          { n: 10, pos: "50% 58%", ko: "창가 커튼 앞에서 마주 서 있는 신랑과 신부의 흑백 실루엣", ja: "窓のカーテンの前で向き合う新郎と新婦のモノクロームのシルエット" },
+          { n: 11, ko: "계단 아래에서 손을 잡고 마주 보는 신랑과 신부", ja: "階段の下で手を取り合って見つめ合う新郎と新婦" },
+          { n: 12, pos: "50% 42%", ko: "대리석 기둥이 늘어선 로비를 걷는 신랑과 신부", ja: "大理石の柱が並ぶロビーを歩く新郎と新婦" },
+          { n: 13, pos: "42% 50%", ko: "마차에 오르는 신부에게 손을 내미는 신랑", ja: "馬車に乗る新婦に手を差し伸べる新郎" }
+        ];
+
+        var I18N = {
+          ko: {
+            title: "김시우 · 호야 메구미 결혼합니다",
+            toggleLabel: "언어 선택",
+            coverAlt: "웨스틴 도쿄의 계단에서 손을 잡고 서 있는 신랑 김시우와 신부 호야 메구미",
+            calendarLabel: "2027년 2월 달력, 21일 예식",
+            dow: ["일", "월", "화", "수", "목", "금", "토"],
+            coverNamesSmall: "김시우 · 호야 메구미",
+            ddayLabel: "예식까지",
+            ddaySub: "2027년 2월 21일 일요일",
+            where: '울산 보람컨벤션 <span class="hall">4층 카리나홀</span>',
+            inviteTitle: "초대합니다",
+            greeting: "서로 다른 두 사람이 만나<br />하나의 길을 함께 걷기로 했습니다.<br />소중한 분들을 모시고<br />새로운 시작을 함께하려 합니다.",
+            groomParents: '<span class="parent-names">김이성 · 이지미</span>의 장남',
+            groomRole: "신랑",
+            groomName: "김시우",
+            brideParents: '<span class="parent-names">호야 토시키 · 콘노 아츠코</span>의 장녀',
+            brideRole: "신부",
+            brideName: "호야 메구미",
+            galleryTitle: "우리의 순간",
+            galleryNote: "사진을 누르면 크게 볼 수 있습니다",
+            detailsTitle: "예식 안내",
+            infoWhenKey: "일시",
+            infoWhenVal: '2027년 2월 21일 일요일<span class="sub">오전 11시 30분</span>',
+            infoWhereKey: "장소",
+            infoWhereVal: '울산 보람컨벤션 4층 카리나홀<span class="sub">울산 남구 왕생로 160</span>',
+            locationTitle: "오시는 길",
+            venueName: '보람컨벤션 <span class="hall">4층 카리나홀</span>',
+            venueAddress: "울산 남구 왕생로 160",
+            naverLabel: "네이버지도",
+            kakaoLabel: "카카오맵",
+            googleLabel: "구글지도",
+            addressCopyLabel: "예식장 주소 복사",
+            accountTitle: "마음 전하실 곳",
+            accountNotice: "※ 예시용 샘플 계좌입니다. 실제 계좌가 아닙니다.",
+            accountGroomLabel: "신랑",
+            accountFatherLabel: "아버님",
+            accountMotherLabel: "어머님",
+            accountNumber: "샘플은행 000-0000-000000",
+            accountGroomHolder: "예금주 김시우",
+            accountFatherHolder: "예금주 김이성",
+            accountMotherHolder: "예금주 이지미",
+            copyLabel: "복사",
+            copyDone: "복사됨",
+            draftNote: "디자인 시안 — 문구와 계좌는 예시입니다",
+            lbLabel: "사진 크게 보기",
+            lbClose: "닫기",
+            lbPrev: "이전 사진",
+            lbNext: "다음 사진",
+            thumbLabel: function (n) { return n + "번째 사진 크게 보기"; },
+            ddayToday: "오늘, 두 사람이 결혼합니다.",
+            ddayPast: "축하해 주셔서 감사합니다."
+          },
+          ja: {
+            title: "キム・シウ · ホヤ・メグミ 結婚いたします",
+            toggleLabel: "言語選択",
+            coverAlt: "ウェスティン東京の階段で手を取り合って立つ新郎キム・シウと新婦ホヤ・メグミ",
+            calendarLabel: "2027年2月のカレンダー、21日が挙式日",
+            dow: ["日", "月", "火", "水", "木", "金", "土"],
+            coverNamesSmall: "キム・シウ · ホヤ・メグミ",
+            ddayLabel: "挙式まで",
+            ddaySub: "2027年2月21日（日）",
+            where: '蔚山 ボラムコンベンション <span class="hall">4階 カリーナホール</span>',
+            inviteTitle: "ご招待",
+            greeting: "異なるふたりが出会い、<br />ひとつの道をともに歩むことにいたしました。<br />大切な皆さまをお迎えし、<br />新たな門出をご一緒できれば幸いです。",
+            groomParents: '<span class="parent-names">キム・イソン · イ・ジミ</span>の長男',
+            groomRole: "新郎",
+            groomName: "キム・シウ",
+            brideParents: '<span class="parent-names">ホヤ・トシキ · コンノ・アツコ</span>の長女',
+            brideRole: "新婦",
+            brideName: "ホヤ・メグミ",
+            galleryTitle: "ふたりの瞬間",
+            galleryNote: "写真をタップすると大きく表示されます",
+            detailsTitle: "挙式のご案内",
+            infoWhenKey: "日時",
+            infoWhenVal: '2027年2月21日（日）<span class="sub">午前11時30分</span>',
+            infoWhereKey: "会場",
+            infoWhereVal: '蔚山 ボラムコンベンション 4階 カリーナホール<span class="sub">蔚山広域市 南区 王生路 160</span>',
+            locationTitle: "アクセス",
+            venueName: 'ボラムコンベンション <span class="hall">4階 カリーナホール</span>',
+            venueAddress: '蔚山広域市 南区 王生路 160<span class="sub">울산 남구 왕생로 160</span>',
+            naverLabel: "NAVER地図",
+            kakaoLabel: "カカオマップ",
+            googleLabel: "Googleマップ",
+            addressCopyLabel: "会場の住所をコピー",
+            accountTitle: "お祝いのお気持ち",
+            accountNotice: "※ サンプル口座です。実際の口座ではありません。",
+            accountGroomLabel: "新郎",
+            accountFatherLabel: "新郎の父",
+            accountMotherLabel: "新郎の母",
+            accountNumber: "サンプル銀行 000-0000-000000",
+            accountGroomHolder: "口座名義 キム・シウ",
+            accountFatherHolder: "口座名義 キム・イソン",
+            accountMotherHolder: "口座名義 イ・ジミ",
+            copyLabel: "コピー",
+            copyDone: "コピー済み",
+            draftNote: "デザイン案 — 文面と口座は例示です",
+            lbLabel: "写真を大きく表示",
+            lbClose: "閉じる",
+            lbPrev: "前の写真",
+            lbNext: "次の写真",
+            thumbLabel: function (n) { return n + "枚目の写真を大きく表示"; },
+            ddayToday: "本日、ふたりは結婚いたします。",
+            ddayPast: "お祝いいただき、ありがとうございました。"
+          }
+        };
+
+        var lang = "ko";
+        var ddayBig = document.getElementById("ddayBig");
+        var ddaySub = document.getElementById("ddaySub");
+
+        /* D-day only: whole calendar days from today (KST) to 2027-02-21. */
+        function renderDday() {
+          var nowKst = new Date(Date.now() + 9 * 3600000);
+          var today = Date.UTC(nowKst.getUTCFullYear(), nowKst.getUTCMonth(), nowKst.getUTCDate());
+          var days = Math.round((Date.UTC(2027, 1, 21) - today) / 86400000);
+          if (days > 0) {
+            ddayBig.innerHTML = '<span class="dday-d">D-</span>' + days;
+            ddaySub.textContent = I18N[lang].ddaySub;
+          } else if (days === 0) {
+            ddayBig.innerHTML = '<span class="dday-d">D-</span>DAY';
+            ddaySub.textContent = I18N[lang].ddayToday;
+          } else {
+            ddayBig.innerHTML = '<span class="dday-d">D+</span>' + (-days);
+            ddaySub.textContent = I18N[lang].ddayPast;
+          }
+        }
+
+        /* ---------- gallery grid ---------- */
+        var grid = document.getElementById("galleryGrid");
+        var thumbs = [];
+        PHOTOS.forEach(function (photo, i) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "thumb";
+          var img = document.createElement("img");
+          img.src = "assets/thumb-" + photo.n + ".jpg";
+          if (photo.pos) img.style.objectPosition = photo.pos;
+          img.alt = photo.ko;
+          img.loading = "lazy";
+          img.width = 480;
+          img.height = 480;
+          btn.appendChild(img);
+          btn.addEventListener("click", function () { openLightbox(i); });
+          grid.appendChild(btn);
+          thumbs.push(btn);
+        });
+
+        /* ---------- lightbox ---------- */
+        var lightbox = document.getElementById("lightbox");
+        var lbImg = document.getElementById("lbImg");
+        var lbCurrent = document.getElementById("lbCurrent");
+        document.getElementById("lbTotal").textContent = String(PHOTOS.length);
+        var lbClose = document.getElementById("lbClose");
+        var lbStage = document.getElementById("lbStage");
+        var lbIndex = 0;
+        var lbOpen = false;
+        var lastFocus = null;
+
+        function showPhoto(i) {
+          lbIndex = (i + PHOTOS.length) % PHOTOS.length;
+          lbImg.classList.remove("shown");
+          var next = new Image();
+          next.onload = function () {
+            lbImg.src = next.src;
+            lbImg.alt = PHOTOS[lbIndex][lang];
+            requestAnimationFrame(function () { lbImg.classList.add("shown"); });
+          };
+          next.src = "assets/gallery-" + PHOTOS[lbIndex].n + ".jpg";
+          lbCurrent.textContent = String(lbIndex + 1);
+          [lbIndex + 1, lbIndex - 1].forEach(function (n) {
+            var pre = new Image();
+            pre.src = "assets/gallery-" + PHOTOS[(n + PHOTOS.length) % PHOTOS.length].n + ".jpg";
+          });
+        }
+        function openLightbox(i) {
+          lastFocus = document.activeElement;
+          lbOpen = true;
+          lightbox.hidden = false;
+          document.body.style.overflow = "hidden";
+          requestAnimationFrame(function () { lightbox.classList.add("open"); });
+          showPhoto(i);
+          lbClose.focus();
+        }
+        function closeLightbox() {
+          lbOpen = false;
+          lightbox.classList.remove("open");
+          document.body.style.overflow = "";
+          setTimeout(function () { if (!lbOpen) lightbox.hidden = true; }, 360);
+          if (lastFocus) lastFocus.focus();
+        }
+        lbClose.addEventListener("click", closeLightbox);
+        document.getElementById("lbPrev").addEventListener("click", function () { showPhoto(lbIndex - 1); });
+        document.getElementById("lbNext").addEventListener("click", function () { showPhoto(lbIndex + 1); });
+        lbStage.addEventListener("click", function (e) {
+          if (e.target === lbStage) closeLightbox();
+        });
+        document.addEventListener("keydown", function (e) {
+          if (!lbOpen) return;
+          if (e.key === "Escape") closeLightbox();
+          else if (e.key === "ArrowLeft") showPhoto(lbIndex - 1);
+          else if (e.key === "ArrowRight") showPhoto(lbIndex + 1);
+        });
+        var touchX = null;
+        lbStage.addEventListener("touchstart", function (e) {
+          touchX = e.changedTouches[0].clientX;
+        }, { passive: true });
+        lbStage.addEventListener("touchend", function (e) {
+          if (touchX === null) return;
+          var dx = e.changedTouches[0].clientX - touchX;
+          touchX = null;
+          if (Math.abs(dx) < 42) return;
+          showPhoto(lbIndex + (dx < 0 ? 1 : -1));
+        }, { passive: true });
+
+        /* ---------- language ---------- */
+        function setLang(next) {
+          lang = next;
+          var t = I18N[lang];
+          document.documentElement.lang = lang;
+          document.title = t.title;
+          document.getElementById("langToggle").setAttribute("aria-label", t.toggleLabel);
+          document.getElementById("coverImg").alt = t.coverAlt;
+          document.getElementById("calendar").setAttribute("aria-label", t.calendarLabel);
+          var nodes = document.querySelectorAll("[data-i18n]");
+          for (var i = 0; i < nodes.length; i++) {
+            var key = nodes[i].getAttribute("data-i18n");
+            if (t[key]) nodes[i].innerHTML = t[key];
+          }
+          var dows = document.querySelectorAll("[data-dow]");
+          for (var j = 0; j < dows.length; j++) {
+            dows[j].textContent = t.dow[Number(dows[j].getAttribute("data-dow"))];
+          }
+          var buttons = document.querySelectorAll(".lang-toggle button");
+          for (var k = 0; k < buttons.length; k++) {
+            buttons[k].setAttribute("aria-pressed", String(buttons[k].getAttribute("data-lang") === lang));
+          }
+          thumbs.forEach(function (btn, idx) {
+            btn.setAttribute("aria-label", t.thumbLabel(idx + 1));
+            btn.querySelector("img").alt = PHOTOS[idx][lang];
+          });
+          lightbox.setAttribute("aria-label", t.lbLabel);
+          lbClose.setAttribute("aria-label", t.lbClose);
+          document.getElementById("lbPrev").setAttribute("aria-label", t.lbPrev);
+          document.getElementById("lbNext").setAttribute("aria-label", t.lbNext);
+          if (lbOpen) lbImg.alt = PHOTOS[lbIndex][lang];
+          renderDday();
+        }
+        var langButtons = document.querySelectorAll(".lang-toggle button");
+        for (var i = 0; i < langButtons.length; i++) {
+          langButtons[i].addEventListener("click", function () {
+            setLang(this.getAttribute("data-lang"));
+          });
+        }
+
+        /* ---------- copy ---------- */
+        function copyText(text, done) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+          } else {
+            fallbackCopy(text, done);
+          }
+        }
+        function fallbackCopy(text, done) {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "absolute";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+          done();
+        }
+        var copyButtons = document.querySelectorAll(".copy-btn, .addr-copy-btn");
+        for (var c = 0; c < copyButtons.length; c++) {
+          copyButtons[c].addEventListener("click", function () {
+            var btn = this;
+            var labelKey = btn.getAttribute("data-label-key") || "copyLabel";
+            copyText(btn.getAttribute("data-copy"), function () {
+              btn.textContent = I18N[lang].copyDone;
+              setTimeout(function () { btn.textContent = I18N[lang][labelKey]; }, 1600);
+            });
+          });
+        }
+
+        /* ---------- scroll reveal ---------- */
+        var revealEls = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("in");
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+          revealEls.forEach(function (el) { io.observe(el); });
+        } else {
+          revealEls.forEach(function (el) { el.classList.add("in"); });
+        }
+
+        setLang("ko");
+      })();
+    </script>
+  </body>
+</html>
