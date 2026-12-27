@@ -4,6 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f4efe4" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/favicon.png" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="description" content="2027년 2월 21일 일요일 오전 11시 30분, 울산 보람컨벤션 4층 카리나홀" />
     <meta property="og:type" content="website" />
@@ -524,6 +527,13 @@
         cursor: pointer;
       }
 
+      /* ---------- transport ---------- */
+      .transport { max-width: min(360px, 100%); margin: 34px auto 0; text-align: left; border-top: 1px solid var(--line); }
+      .transport-row { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+      .transport-label { margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: var(--navy, inherit); }
+      .transport-text { margin: 0; font-size: 13.5px; line-height: 1.75; color: var(--muted); word-break: keep-all; }
+      html[lang="ja"] .transport-text { word-break: normal; }
+
       /* ---------- account ---------- */
       .account { max-width: min(360px, 100%); margin: 0 auto; text-align: left; border-top: 1px solid var(--line); }
       .account-panel { padding: 20px 4px 2px; }
@@ -764,7 +774,7 @@
         <div class="dday-block" id="ddayBlock">
           <p class="dday-label" data-i18n="ddayLabel">예식까지</p>
           <p class="dday-big" id="ddayBig"><span class="dday-d">D-</span><span id="ddayNum">–</span></p>
-          <p class="dday-sub" id="ddaySub" data-i18n="ddaySub">2027년 2월 21일 일요일</p>
+          <p class="dday-sub" id="ddaySub"></p>
         </div>
       </section>
 
@@ -818,6 +828,20 @@
         </div>
 
         <button type="button" class="addr-copy-btn" data-copy="울산 남구 왕생로 160" data-label-key="addressCopyLabel" data-i18n="addressCopyLabel">예식장 주소 복사</button>
+        <div class="transport">
+          <div class="transport-row">
+            <p class="transport-label" data-i18n="parkingLabel">주차</p>
+            <p class="transport-text" data-i18n="parkingText">건물 내 주차장(지하 2층~지상 4층)을 이용하실 수 있으며, 웨딩 이용 시 최대 3시간 주차권을 드립니다. 만차 시 인근 세이브존·울산문화예술회관·남구청 주차장(최대 3시간)을 이용해 주세요. 문화예술회관과 예식장 사이에는 셔틀이 5~8분 간격으로 운행됩니다.</p>
+          </div>
+          <div class="transport-row">
+            <p class="transport-label" data-i18n="ktxLabel">KTX · SRT</p>
+            <p class="transport-text" data-i18n="ktxText">울산역에서 5001번 리무진 버스를 타고 보람병원입구에서 하차하시면 가깝습니다. 태화강역에서는 택시로 약 10분 거리입니다.</p>
+          </div>
+          <div class="transport-row">
+            <p class="transport-label" data-i18n="busLabel">고속 · 시외버스</p>
+            <p class="transport-text" data-i18n="busText">울산고속버스터미널에서 택시로 약 5분 거리입니다.</p>
+          </div>
+        </div>
       </section>
 
       <!-- Account -->
@@ -908,7 +932,6 @@
             dow: ["일", "월", "화", "수", "목", "금", "토"],
             coverNamesSmall: "김시우 · 호야 메구미",
             ddayLabel: "예식까지",
-            ddaySub: "2027년 2월 21일 일요일",
             where: '울산 보람컨벤션 <span class="hall">4층 카리나홀</span>',
             inviteTitle: "초대합니다",
             greeting: "도쿄에서 만나 부부가 된 두 사람이<br />울산에서 소중한 분들께 인사드리려 합니다.<br />저희의 새로운 시작을<br />따뜻하게 지켜봐 주시면 감사하겠습니다.",
@@ -932,6 +955,12 @@
             kakaoLabel: "카카오맵",
             googleLabel: "구글지도",
             addressCopyLabel: "예식장 주소 복사",
+            parkingLabel: "주차",
+            parkingText: "건물 내 주차장(지하 2층~지상 4층)을 이용하실 수 있으며, 웨딩 이용 시 최대 3시간 주차권을 드립니다. 만차 시 인근 세이브존·울산문화예술회관·남구청 주차장(최대 3시간)을 이용해 주세요. 문화예술회관과 예식장 사이에는 셔틀이 5~8분 간격으로 운행됩니다.",
+            ktxLabel: "KTX · SRT",
+            ktxText: "울산역에서 5001번 리무진 버스를 타고 보람병원입구에서 하차하시면 가깝습니다. 태화강역에서는 택시로 약 10분 거리입니다.",
+            busLabel: "고속 · 시외버스",
+            busText: "울산고속버스터미널에서 택시로 약 5분 거리입니다.",
             accountTitle: "마음 전하실 곳",
             accountFatherLabel: "신랑측 아버님",
             accountMotherLabel: "신랑측 어머님",
@@ -957,7 +986,6 @@
             dow: ["日", "月", "火", "水", "木", "金", "土"],
             coverNamesSmall: "キム・シウ · ホヤ・メグミ",
             ddayLabel: "挙式まで",
-            ddaySub: "2027年2月21日（日）",
             where: '蔚山 ボラムコンベンション <span class="hall">4階 カリーナホール</span>',
             inviteTitle: "ご招待",
             greeting: "東京で出会い、夫婦となったふたりが<br />蔚山で大切な皆さまにご挨拶いたします。<br />私たちの新たな門出を<br />温かく見守っていただければ幸いです。",
@@ -981,6 +1009,12 @@
             kakaoLabel: "カカオマップ",
             googleLabel: "Googleマップ",
             addressCopyLabel: "会場の住所をコピー",
+            parkingLabel: "駐車場",
+            parkingText: "建物内駐車場（地下2階〜地上4階）をご利用いただけます。ウェディングご利用の方は最大3時間分の駐車券をお渡しします。満車の場合は近隣のセーブゾーン・蔚山文化芸術会館・南区庁の駐車場（最大3時間）をご利用ください。文化芸術会館と会場の間はシャトルバスが5〜8分間隔で運行しています。",
+            ktxLabel: "KTX・SRT",
+            ktxText: "蔚山駅から5001番リムジンバスに乗り、ボラム病院入口で下車すると便利です。太和江駅からはタクシーで約10分です。",
+            busLabel: "高速・市外バス",
+            busText: "蔚山高速バスターミナルからタクシーで約5分です。",
             accountTitle: "お祝いのお気持ち",
             accountFatherLabel: "新郎側の父",
             accountMotherLabel: "新郎側の母",
@@ -1011,7 +1045,7 @@
           var days = Math.round((Date.UTC(2027, 1, 21) - today) / 86400000);
           if (days > 0) {
             ddayBig.innerHTML = '<span class="dday-d">D-</span>' + days;
-            ddaySub.textContent = I18N[lang].ddaySub;
+            ddaySub.textContent = "";
           } else if (days === 0) {
             ddayBig.innerHTML = '<span class="dday-d">D-</span>DAY';
             ddaySub.textContent = I18N[lang].ddayToday;
