@@ -653,7 +653,8 @@
         justify-content: center;
         position: relative;
         padding: 8px 12px;
-        touch-action: pan-y;
+        touch-action: none;
+        overflow: hidden;
       }
       .lb-stage img {
         max-width: 100%;
@@ -1095,7 +1096,13 @@
         var lbOpen = false;
         var lastFocus = null;
 
+        var zoomScale = 1, zoomX = 0, zoomY = 0;
+        function applyZoom() {
+          lbImg.style.transform = "translate(" + zoomX + "px," + zoomY + "px) scale(" + zoomScale + ")";
+        }
+        function resetZoom() { zoomScale = 1; zoomX = 0; zoomY = 0; lbImg.style.transform = ""; }
         function showPhoto(i) {
+          resetZoom();
           lbIndex = (i + PHOTOS.length) % PHOTOS.length;
           lbImg.classList.remove("shown");
           var next = new Image();
@@ -1139,12 +1146,41 @@
           else if (e.key === "ArrowLeft") showPhoto(lbIndex - 1);
           else if (e.key === "ArrowRight") showPhoto(lbIndex + 1);
         });
-        var touchX = null;
+        var touchX = null, pinchDist = null, panStart = null, lastTap = 0, pinchStartScale = 1;
+        function dist(t) {
+          var dx = t[0].clientX - t[1].clientX, dy = t[0].clientY - t[1].clientY;
+          return Math.sqrt(dx * dx + dy * dy);
+        }
         lbStage.addEventListener("touchstart", function (e) {
-          touchX = e.changedTouches[0].clientX;
+          if (e.touches.length === 2) {
+            pinchDist = dist(e.touches); pinchStartScale = zoomScale; touchX = null; panStart = null;
+          } else if (e.touches.length === 1) {
+            touchX = e.touches[0].clientX;
+            panStart = { x: e.touches[0].clientX, y: e.touches[0].clientY, zx: zoomX, zy: zoomY };
+            var now = Date.now();
+            if (now - lastTap < 320) {
+              if (zoomScale > 1) resetZoom();
+              else { zoomScale = 2.5; applyZoom(); }
+              lastTap = 0; touchX = null;
+            } else lastTap = now;
+          }
+        }, { passive: true });
+        lbStage.addEventListener("touchmove", function (e) {
+          if (e.touches.length === 2 && pinchDist) {
+            zoomScale = Math.min(4, Math.max(1, pinchStartScale * dist(e.touches) / pinchDist));
+            if (zoomScale === 1) { zoomX = 0; zoomY = 0; }
+            applyZoom();
+          } else if (e.touches.length === 1 && panStart && zoomScale > 1) {
+            var maxX = lbStage.clientWidth * (zoomScale - 1) / 2;
+            var maxY = lbStage.clientHeight * (zoomScale - 1) / 2;
+            zoomX = Math.min(maxX, Math.max(-maxX, panStart.zx + e.touches[0].clientX - panStart.x));
+            zoomY = Math.min(maxY, Math.max(-maxY, panStart.zy + e.touches[0].clientY - panStart.y));
+            applyZoom();
+          }
         }, { passive: true });
         lbStage.addEventListener("touchend", function (e) {
-          if (touchX === null) return;
+          if (e.touches.length === 0) pinchDist = null;
+          if (touchX === null || zoomScale > 1) { touchX = null; return; }
           var dx = e.changedTouches[0].clientX - touchX;
           touchX = null;
           if (Math.abs(dx) < 42) return;
